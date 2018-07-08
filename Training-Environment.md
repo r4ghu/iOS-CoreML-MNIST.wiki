@@ -1,0 +1,1 @@
+For training the custom model on MNIST
